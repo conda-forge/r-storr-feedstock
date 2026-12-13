@@ -3,7 +3,7 @@
 
 package:
   name: r-storr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5a76ad87af6d4cd21d26a13422217508cf5d83f608e24688bc136e97fb4eeea
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
